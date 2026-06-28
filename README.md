@@ -1,6 +1,6 @@
 # User Management Dashboard
 
-A clean, responsive admin dashboard for managing user records. Supports full CRUD operations against [JSONPlaceholder](https://jsonplaceholder.typicode.com/users) : https://jsonplaceholder.typicode.com/users
+A simple web application where users can view, add, edit, and delete user details from a mock backend API url and a clean, responsive admin dashboard for managing user records. Supports full CRUD operations against [JSONPlaceholder](https://jsonplaceholder.typicode.com/users) : https://jsonplaceholder.typicode.com/users
 
 ## Live Demo
 
